@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <title>Food</title>
+</head>
+
+<body>
+    <!--Nav Bar-->
+
+    <nav class="navbar navbar-expand-lg bg-danger fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand text-white fw-bold" href="#">Foodies</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#order">Orders</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            offers%
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Todays offer</a></li>
+                            <li><a class="dropdown-item" href="#">Family budget</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">party Offer</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" aria-disabled="true" href="#About">About</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-warning" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!--End Nav-->
+
+    <!--Carousal-->
+
+    <div id="carouselExampleCaptions" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="images/Butterchicken.webp" class="slide d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2>Indian</h2>
+                    <p>मेंढक उस मक्खन के गोले पर चढ़ गया और बर्तन से बाहर कूद गया।</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/pizza.webp" class="slide d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2>Italic</h2>
+                    <p>Un assaggio d'Italia vi aspetta,</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/Sushi.webp" class="slide d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2>Japanes</h2>
+                    <p>繊細な味のバランス、新鮮な食材、そして芸術的な盛り付けによって世界的な人気を博している、有名で多様な日本の食文化。</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!-- End Carousal-->
+
+    <!--Order Section-->
+
+    
+    <div class="container mb-4" id="order" >
+        <h1 class="text-center ">Icons items</h1>
+        <div class="row row-cols-md-2 row-cols-lg-3 gy-5">
+            <div class="col d-flex justify-content-center">
+                <div class="card border-danger text-center h-100" style="width: 18rem; height: 27rem;">
+                    <img src="images/sushi2.webp" class="card-img-top img-fluid" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Uramaki style sushi</h5>
+                        <p class="card-text">
+                            Commonly referred to as"inside-out" rolls because the rice is on the outside and the nori (seaweed) is on the inside 
+                        </p>
+                        <h5 class="card-title" >Rs: 199.00</h5>
+                        <a href="#" class="btn btn-danger">Place the order</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col d-flex justify-content-center">
+                <div class="card border-danger text-center h-100" style="width: 18rem; height: 27rem;">
+                    <img src="images/noodles.webp" class="card-img-top img-fluid" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Ramen</h5>
+                        <p class="card-text">
+                            wheat-based Ramen (rich broth), thick chewy Udon, nutty buckwheat Soba, and stir-fried wheat Yakisoba 
+                        </p>
+                        <h5 class="card-title" >Rs: 199.00</h5>
+                        <a href="#" class="btn btn-danger">Place the order</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col d-flex justify-content-center">
+                <div class="card border-danger text-center h-100" style="width: 18rem; height: 27rem;">
+                    <img src="images/sushi3.webp" class="card-img-top img-fluid" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Sushi</h5>
+                        <p class="card-text">
+                            or Itamae, is a highly skilled chef who undergoes rigorous, decade-long apprenticeships to master the art of sushi 
+                        </p>
+                        <h5 class="card-title" >Rs: 300.00</h5>
+                        <a href="#" class="btn btn-danger">Place the order</a>
+                    </div>
+                </div>
+            
+            </div>
+        
+        
+            <div class="col d-flex justify-content-center">
+                 <div class="card border-danger text-center" style="width: 18rem; height: 27rem;">
+                    <img src="images/pasta.webp" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Spaghetti pomodoro</h5>
+                        <p class="card-text">
+                            A classic Italian pasta dish. Its speciality lies in its bold, savory flavor profile derived from a few simple pantry staples.
+                        </p>
+                        <h5 class="card-title" >Rs: 350.00</h5>
+                        <a href="#" class="btn btn-danger">Place the order</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col d-flex justify-content-center">
+                 <div class="card border-danger text-center" style="width: 18rem; height: 27rem;">
+                    <img src="images/italicfood.webp" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Antipasto platter</h5>
+                        <p class="card-text">
+                            the unique combination of fresh, oceanic flavors with traditional pizza elements:
+                        </p>
+                        <h5 class="card-title" >Rs: 400.00</h5>
+                        <a href="#" class="btn btn-danger">Place the order</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col d-flex justify-content-center">
+                 <div class="card border-danger text-center" style="width: 18rem; height: 27rem;">
+                    <img src="images/pizza2.webp" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Neapolitan pizza</h5>
+                        <p class="card-text">
+                           A specific, highly traditional style of pizza from Naples, and use of specific, high-quality ingredients  
+                        </p>
+                        <h5 class="card-title" >Rs: 400.00</h5>
+                        <a href="#" class="btn btn-danger">Place the order</a>
+                    </div>
+                </div>
+            </div>
+       
+        
+            <div class="col d-flex justify-content-center">
+                 <div class="card border-danger text-center" style="width: 18rem; height: 27rem;">
+                    <img src="images/Briyani.webp" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Hyderabadi Briyani</h5>
+                        <p class="card-text">
+                            A complex layers of aromatic rice, spiced meat/vegetables, and rich spices (like saffron, cardamom, cinnamon),
+                        </p>
+                        <h5 class="card-title" >Rs: 350.00</h5>
+                        <a href="#" class="btn btn-danger">Place the order</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col d-flex justify-content-center">
+                 <div class="card border-danger text-center" style="width: 18rem; height: 27rem;">
+                    <img src="images/Butterchicken1.webp" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Butter chicken</h5>
+                        <p class="card-text">
+                            specialty lies in its incredibly rich, creamy, and subtly sweet tomato-based gravy
+                        </p>
+                        <h5 class="card-title " >Rs: 400.00</h5>
+                        <a href="#" class="btn btn-danger">Place the order</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col d-flex justify-content-center">
+                 <div class="card border-danger text-center" style="width: 18rem; height: 27rem;">
+                    <img src="images/ideli.webp" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">idli</h5>
+                        <p class="card-text">
+                           a light, steamed South Indian dish, made from fermented rice and lentils 
+                        </p>
+                        <h5 class="card-title" >Rs: 400.00</h5>
+                        <a href="#" class="btn btn-danger">Place the order</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--End Order-->
+
+    <!--Footer-->
+
+    <div class="container-fluid bg-danger text-center" id="About">
+        <div class="row">
+            <h1 class="text-center">Location</h1>
+            <div class="col">
+                <div class="text-center">
+                <h1 class="text-white">Foodies Restaurant</h1>
+                <h4 class="">kochi</h4>
+                <h4>Kerala</h4>
+                <p>Tel: 6574393934</p>
+                <p>Email:Foodies@email.com</p>
+                <p>www.foodies.com</p>
+            </div>
+            <div class="col"></div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+    <!--Bootstrap JS-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+  <script>
+    let btns=document.querySelectorAll(".btn");
+    btns.forEach(function (btn){
+        btn.addEventListener("click",function(){
+            alert("Ordered Successfully")
+        });
+    });
+  </script>
+
+
+</body>
+
+</html>
